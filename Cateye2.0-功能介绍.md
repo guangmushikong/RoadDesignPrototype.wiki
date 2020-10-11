@@ -1,6 +1,18 @@
 ## 1. 新增功能
 ### 1.1 开源影像图加载
 1.1.1支持各种开源影像的加载
+* openstreetmap 
+> URL：https://tile.openstreetmap.org/{z}/{x}/{y}.png  
+> 坐标系：WGS84
+* 高德路网
+> URL：https://wprd01.is.autonavi.com/appmaptile?x={x}&y={y}&z={z}&lang=zh_cn&size=1&scl=2&style=8&ltype=11    
+> 坐标系：GCJ02  
+* 天地图卫星图
+> URL：https://t6.tianditu.gov.cn/DataServer?T=img_w&x={x}&y={y}&l={z}&tk=c018d929cca6f1f36317cdc4fff087ab
+> 坐标系：WGS84
+* 天地图路网
+> URL：https://t6.tianditu.gov.cn/DataServer?T=vec_w&x={x}&y={y}&l={z}&tk=c018d929cca6f1f36317cdc4fff087ab  
+> 坐标系：WGS84
 ### 1.2 KML数据源加载
 1.2.1 移动端支持KML数据的加载
 ### 1.3 DWG数据源加载
